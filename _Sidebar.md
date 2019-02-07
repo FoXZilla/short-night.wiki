@@ -1,3 +1,3 @@
-- 中文指南
-- English Guide
-- APIs
+中文指南
+English Guide
+APIs
