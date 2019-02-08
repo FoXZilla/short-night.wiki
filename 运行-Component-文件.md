@@ -116,7 +116,7 @@ timeline.apply().then(function () { // 应用 timeline 中的 drawInfo。此方�
 
 ```diff
   "scripts": {
-+   "dev": "webpack -w --mode=development",
++   "dev": "webpack --watch --mode=development",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
 ```
