@@ -1,4 +1,4 @@
-[上一节](https://github.com/FoXZilla/short-night/wiki/手动绘制)的代码中我们手动实例化了 axisBody、eventMark、eventBody、eventAxis 4个 Component，可能你已经发现了，它们数据是有依赖次序的，且和它们 `draw()` 方法调用次序没有关系 —— EventBody 和 EventAxis 依赖于 EventMark 的 drawInfo，但是 EventMark 确应该排在最后被 `draw()`。
+[上一节](https://github.com/FoXZilla/short-night/wiki/手动绘制一个-Component)的代码中我们手动实例化了 axisBody、eventMark、eventBody、eventAxis 4个 Component，可能你已经发现了，它们数据是有依赖次序的，且和它们 `draw()` 方法调用次序没有关系 —— EventBody 和 EventAxis 依赖于 EventMark 的 drawInfo，但是 EventMark 确应该排在最后被 `draw()`。
 
 下边是 Short Night 中 apply() 和 draw() 的源码：
 
