@@ -2,7 +2,7 @@
 
 目标是给出如下的事件信息：
 
-```json
+```ts
 const events = [{
     date: '2017-5',
     title: 'Axis example 1',
