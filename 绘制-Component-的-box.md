@@ -31,7 +31,9 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
     }
 ```
 
-完成后，刷新页面，你应该会看见页面上多了条黑色的竖线。
+完成后，刷新页面，你应该会看见页面上多了条黑色的竖线。如下图：
+
+![Draw box of AxisBody](https://user-images.githubusercontent.com/13781420/52521615-978f5800-2cb4-11e9-98e1-b2303b47422e.png)
 
 让我们来解释下发生了什么。
 
@@ -158,4 +160,6 @@ export default class EventMark extends Engine.EventMark {
  }
 ```
 
-改好后，刷新下页面，找的对应颜色的 Component，结合它们的名字，现在应该大致理解每一个 Component 大概是做什么的了吧？
+改好后，刷新下页面，你可以应该可以看到下图效果：
+
+![Draw all box of component](https://user-images.githubusercontent.com/13781420/52521637-e5a45b80-2cb4-11e9-9830-38684d389668.png)
