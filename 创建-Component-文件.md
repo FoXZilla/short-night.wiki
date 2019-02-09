@@ -1,4 +1,4 @@
-一个 [Short Night 时间线是由9个部件组成](https://github.com/FoXZilla/short-night/wiki/Short-Night-%E7%BB%93%E6%9E%84#component-%E7%BB%93%E6%9E%84)的，因此我们要首先创建这9个文件。
+一个 [Short Night 时间线是由9个部件组成](https://github.com/FoXZilla/short-night/wiki/Short-Night-中的9个-Component)的，因此我们要首先创建9个文件。
 
 文件结构如下：
 
@@ -18,7 +18,9 @@ Timeline.ts
 
 ## 创建叶子组件
 
-根据[组件结构图](https://github.com/FoXZilla/short-night/wiki/Short-Night-%E7%BB%93%E6%9E%84#component-%E7%BB%93%E6%9E%84)，这9个组件文件中除去`/Timeline.ts`、`/Axis/index.ts`、`/Event/index.ts`这3个文件，其他的都是属于叶子节点的文件。
+![](https://go.gliffy.com/go/share/image/sbdt439xmctmmi8mq57i.png?utm_medium=live-embed)
+
+根据上方的 Component 结构图，这9个组件文件中除去`/Timeline.ts`、`/Axis/index.ts`、`/Event/index.ts`这3个文件，其他的都是属于叶子节点的文件。
 
 叶子节点负责画东西，最简单的实现叶子节点的方法，只要实现`draw`方法即可。如轴体 AxisBody 的代码 `/Axis/AxisBody.ts`：
 
@@ -37,7 +39,7 @@ export default class AxisBody extends Engine.AxisBody {
 上边代码中，我们导入了 Short Night 模块，然后声明了一个 `AxisBody` 类继承了 Short Night 中的 AxisBody。上边类中有写2个属性
 
 - `theme`：主题的名称，这个填入一个你喜欢的名字即可，确保所有 Component 用的是同一个 theme 名称即可
-- `draw()`：当组件被画时调用的方法。这不是一个“钩子”，而是功能本身的函数。主题作者需要在 `draw()` 中完成将该组件“画上去”的工作。这里我们先简单的调用`super.draw()`，什么都不做
+- `draw()`：当组件被画时调用的方法。这不是一个“钩子”，而是功能本身的函数。主题作者需要在 `draw()` 中完成将该组件“画上去”的工作。这里我们先简单的调用`super.draw()`，什么都不做。
 
 其他叶子节点的文件也都是一样，只不过要将上边代码中的`AxisBody`替换到对应的 Component 名称。
 
@@ -216,6 +218,6 @@ export default class Timeline extends Engine.Timeline {
 
 是不是感觉太简单，简单到已经开始慌了？
 
-代码量少是非常正常的，哪怕是由官方开发的负责漂亮的 [Rules](https://github.com/FoXZilla/Rules)，也仅仅有不到200行代码。
+代码量少是非常正常的，哪怕是由官方开发的负责漂亮的 [Rules](https://github.com/FoXZilla/Rules)，也仅仅有不到300行代码。
 
-原因很简单，因为画一个时间线虽然足够负责足够繁琐，但是其中重复性的工作却有很多，或者说非常多。正是因为重复的工作量有如此之多，所以 Short Night 是一个“引擎”，而不是一套可以直接画出来的“工具”。这也是作者开发的初衷。
+原因很简单，因为画一个时间线虽然足够复杂与繁琐，但是其中重复性的工作却有很多，或者说非常多。正是因为重复的工作量有如此之多，所以 Short Night 是一个“引擎”，而不是一套可以直接画出来的“工具”。这也是作者开发的初衷。
