@@ -30,7 +30,7 @@ draw() {
 
 同时你也可以看到，Short Night 引擎中的代码调用了很多“一看我就知道这个方法是做什么的”的方法。当一个主题想要完成的功能非常复杂，它就需要来重新其中部分的方法，比较常见的是重新`.createElement()`来自定义 Component 生成的 DOM 节点。
 
-比如，如果我希望在 EventBody 中，如果事件有截止事件，那么就把它显示出来。此时，我应该重写 EventBody 的 `createElement()`，代码如下：
+比如，如果我希望在 EventBody 中，如果事件有截止时间，那么就把它显示出来。此时，我应该重写 EventBody 的 `createElement()`，代码如下：
 
 ```diff
 import * as Engine from 'short-night';
