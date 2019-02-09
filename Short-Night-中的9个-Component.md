@@ -17,7 +17,7 @@
 
 ## 例子
 
-下图是 Short Night 绘制出了一个 Timeline 例子：
+下图是 Short Night 绘制出的一个 Timeline 例子：
 
 ![Full timeline](https://user-images.githubusercontent.com/13781420/52520763-437e7680-2ca8-11e9-8d2f-28e19a38dba5.png)
 
