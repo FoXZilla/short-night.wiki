@@ -23,6 +23,8 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
 +       const ctx = this.canvas.getContext('2d');
 +       const box = this.drawInfo.box;
 +
++       ctx.beginPath();
++       ctx.fillStyle = '#000000';
 +       ctx.fillRect(box.x, box.y, box.width, box.height);
 +
         return super.draw();
@@ -38,9 +40,9 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
 - `canvas`：存放用于绘制的 Canvas 元素
 - `container`：HTML元素的容器，通常是一个 DIV。如果一个 Component 需要创建 DOM 节点来完成自身的绘制，应该将 DOM 节点放进 container 中
 - `drawInfo`：存放了**所有** Component 自身所依赖的绘制信息，比如颜色、宽度、绘制坐标等
-- `ext`：扩展管理器，一个用于管理扩展功能
+- `ext`：扩展管理器，一个用于管理扩展的对象
 
-而上边代码中，`this.drawInfo.box`是所有 Component 都有的一个重要属性。它代表了该 Component 所占用的一个方块区域。该值是一个对象，拥有4个属性：
+而上边代码中，`this.drawInfo.box`是**所有 Component 都有**的一个重要属性。它代表了该 Component 所占用的一个方块区域。该值是一个对象，拥有4个属性：
 
 1. `x`：方块区域的 x 坐标，相当于CSS中的`left`
 1. `y`：方块区域的 y 坐标，相当于CSS中的`top`
@@ -71,6 +73,7 @@ class AxisBody extends Engine.AxisBody {
 +        const ctx = this.canvas.getContext('2d');
 +        const box = this.drawInfo.box;
 +
++        ctx.beginPath();
 +        ctx.fillStyle = '#000000';
 +        ctx.fillRect(box.x, box.y, box.width, box.height);
 +
@@ -89,6 +92,7 @@ export default class AxisMilestone extends Engine.AxisMilestone {
 +        const ctx = this.canvas.getContext('2d');
 +        const box = this.drawInfo.box;
 +
++        ctx.beginPath();
 +        ctx.fillStyle = '#aaaaaa';
 +        ctx.fillRect(box.x, box.y, box.width, box.height);
 +
@@ -107,6 +111,7 @@ export default class AxisScale extends Engine.AxisScale {
 +        const ctx = this.canvas.getContext('2d');
 +        const box = this.drawInfo.box;
 +
++        ctx.beginPath();
 +        ctx.fillStyle = '#ff6600';
 +        ctx.fillRect(box.x, box.y, box.width, box.height);
 +
@@ -125,6 +130,7 @@ export default class EventBody extends Engine.EventBody {
 +        const ctx = this.canvas.getContext('2d');
 +        const box = this.drawInfo.box;
 +
++        ctx.beginPath();
 +        ctx.fillStyle = '#eeeeee';
 +        ctx.fillRect(box.x, box.y, box.width, box.height);
 +
@@ -143,6 +149,7 @@ export default class EventMark extends Engine.EventMark {
 +        const ctx = this.canvas.getContext('2d');
 +        const box = this.drawInfo.box;
 +
++        ctx.beginPath();
 +        ctx.fillStyle = '#ff0000';
 +        ctx.fillRect(box.x, box.y, box.width, box.height);
 +
