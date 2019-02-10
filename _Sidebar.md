@@ -5,8 +5,8 @@
 1. [环境配置及运行](https://github.com/FoXZilla/short-night/wiki/环境配置及运行)
 1. [绘制 Component 的 box](https://github.com/FoXZilla/short-night/wiki/绘制-Component-的-box)
 1. [更聪明的绘制](https://github.com/FoXZilla/short-night/wiki/更聪明的绘制)
-1. [手动绘制一个 Component](https://github.com/FoXZilla/short-night/wiki/手动绘制一个-Component)
 1. [重写 Component 中的部分函数](https://github.com/FoXZilla/short-night/wiki/重写-Component-中的部分函数)
+1. [手动绘制一个 Component](https://github.com/FoXZilla/short-night/wiki/手动绘制一个-Component)
 
 ### 专题
 
