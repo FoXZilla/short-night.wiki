@@ -1,5 +1,6 @@
 [**中文指南**](https://github.com/FoXZilla/short-night/wiki/使用-Short-Night-创建时间轴)
 
+1. [准备](https://github.com/FoXZilla/short-night/wiki/准备)
 1. [创建 Component 文件](https://github.com/FoXZilla/short-night/wiki/创建-Component-文件)
 1. [环境配置及运行](https://github.com/FoXZilla/short-night/wiki/环境配置及运行)
 1. [绘制 Component 的 box](https://github.com/FoXZilla/short-night/wiki/绘制-Component-的-box)
