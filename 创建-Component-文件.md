@@ -59,7 +59,7 @@ export default class AxisMilestone extends Engine.AxisMilestone {
 }
 ```
 
-文件：`/Axis/AxisScale .ts`
+文件：`/Axis/AxisScale.ts`
 
 ```ts
 import * as Engine from 'short-night';
@@ -73,21 +73,7 @@ export default class AxisScale extends Engine.AxisScale {
 }
 ```
 
-文件：`/Axis/EventAxis.ts`
-
-```ts
-import * as Engine from 'short-night';
-
-export default class EventAxis extends Engine.EventAxis {
-    theme = 'polar-day';
-
-    draw() {
-        return super.draw();
-    }
-}
-```
-
-文件：`/Axis/EventMark.ts`
+文件：`/Event/EventMark.ts`
 
 ```ts
 import * as Engine from 'short-night';
@@ -101,7 +87,7 @@ export default class EventMark extends Engine.EventMark{
 }
 ```
 
-文件：`/Axis/EventAxis.ts`
+文件：`/Event/EventAxis.ts`
 
 ```ts
 import * as Engine from 'short-night';
@@ -115,7 +101,7 @@ export default class EventAxis extends Engine.EventAxis {
 }
 ```
 
-文件：`/Axis/EventBody.ts`
+文件：`/Event/EventBody.ts`
 
 ```ts
 import * as Engine from 'short-night';
@@ -150,9 +136,9 @@ import EventMark from './EventMark';
 export default class Event extends Engine.Event {
     theme = 'polar-day';
 
-    mark :EventMark;
-    body :EventBody;
-    axis :EventAxis;
+    mark :EventMark = null as any;
+    body :EventBody = null as any;
+    axis :EventAxis = null as any;
 
     bodyConstructor = EventBody;
     axisConstructor = EventAxis;
@@ -163,7 +149,7 @@ export default class Event extends Engine.Event {
 
 可以看到，逻辑组件 Event 仅仅是声明了自己：子节点的构造函数、子节点的类型、主题名。
 
-你甚至可以省略子节点的类型，让代码只有10行！
+而关于上边3个的`as any`，这是为了让叶子 Component 的实例化在引擎内部进行的，所以不用担心。如果你不使用`this.body`、`this.axis`、`this.mark`的话，你也可以省略子节点的类型，让代码只有10行！
 
 ```ts
 import * as Engine from 'short-night';
@@ -218,6 +204,6 @@ export default class Timeline extends Engine.Timeline {
 
 是不是感觉太简单，简单到已经开始慌了？
 
-代码量少是非常正常的，哪怕是由官方开发的负责漂亮的 [Rules](https://github.com/FoXZilla/Rules)，也仅仅有不到300行代码。
+代码量少是非常正常的，哪怕是华丽的 [Rules](https://github.com/FoXZilla/Rules) 也仅仅只有不到300行代码。
 
 原因很简单，因为画一个时间线虽然足够复杂与繁琐，但是其中重复性的工作却有很多，或者说非常多。正是因为重复的工作量有如此之多，所以 Short Night 是一个“引擎”，而不是一套可以直接画出来的“工具”。这也是作者开发的初衷。
