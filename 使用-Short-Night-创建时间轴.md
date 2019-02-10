@@ -65,7 +65,7 @@ const events = [{
 
 可以自动画出下边的图：
 
-![Full timeline](https://user-images.githubusercontent.com/13781420/52520763-437e7680-2ca8-11e9-8d2f-28e19a38dba5.png)
+![Full timeline](https://user-images.githubusercontent.com/13781420/52530840-ba6a4c80-2d46-11e9-9c82-7f8ec42eb2c2.png)
 
 相信我，这非常简单！除开环境配置，一共只有不到200行的代码就可以搞定！
 
