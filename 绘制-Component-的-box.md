@@ -20,7 +20,7 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
 
 ```diff
     draw() {
-+       const ctx = this.canvas.getContext('2d');
++       const ctx = this.canvas.getContext('2d')!;
 +       const box = this.drawInfo.box;
 +
 +       ctx.beginPath();
@@ -33,14 +33,14 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
 
 完成后，刷新页面，你应该会看见页面上多了条黑色的竖线。如下图：
 
-![Draw box of AxisBody](https://user-images.githubusercontent.com/13781420/52521615-978f5800-2cb4-11e9-98e1-b2303b47422e.png)
+![Draw box of AxisBody](https://user-images.githubusercontent.com/13781420/52530531-6493a580-2d42-11e9-8360-967d206c8a46.png)
 
 让我们来解释下发生了什么。
 
-首先，`this`代表当前 Component 本身，其身上有几个非常重要的属性：
+首先，`this`代表当前 Component 本身，其身上有几个非常常用的属性：
 
 - `canvas`：存放用于绘制的 Canvas 元素
-- `container`：HTML元素的容器，通常是一个 DIV。如果一个 Component 需要创建 DOM 节点来完成自身的绘制，应该将 DOM 节点放进 container 中
+- `container`：HTML元素的容器，通常是一个 DIV。如果一个 Component 需要创建 DOM 节点来完成自身的绘制，应该将 DOM 节点放进`container`中
 - `drawInfo`：存放了**所有** Component 自身所依赖的绘制信息，比如颜色、宽度、绘制坐标等
 - `ext`：扩展管理器，一个用于管理扩展的对象
 
@@ -72,7 +72,7 @@ class AxisBody extends Engine.AxisBody {
      theme = 'polar-day';
  
      draw() {
-+        const ctx = this.canvas.getContext('2d');
++        const ctx = this.canvas.getContext('2d')!;
 +        const box = this.drawInfo.box;
 +
 +        ctx.beginPath();
@@ -91,7 +91,7 @@ export default class AxisMilestone extends Engine.AxisMilestone {
      theme = 'polar-day';
  
      draw() {
-+        const ctx = this.canvas.getContext('2d');
++        const ctx = this.canvas.getContext('2d')!;
 +        const box = this.drawInfo.box;
 +
 +        ctx.beginPath();
@@ -110,7 +110,7 @@ export default class AxisScale extends Engine.AxisScale {
      theme = 'polar-day';
  
      draw() {
-+        const ctx = this.canvas.getContext('2d');
++        const ctx = this.canvas.getContext('2d')!;
 +        const box = this.drawInfo.box;
 +
 +        ctx.beginPath();
@@ -129,7 +129,7 @@ export default class EventBody extends Engine.EventBody {
      theme = 'polar-day';
  
      draw() {
-+        const ctx = this.canvas.getContext('2d');
++        const ctx = this.canvas.getContext('2d')!;
 +        const box = this.drawInfo.box;
 +
 +        ctx.beginPath();
@@ -148,7 +148,7 @@ export default class EventMark extends Engine.EventMark {
      theme = 'polar-day';
  
      draw() {
-+        const ctx = this.canvas.getContext('2d');
++        const ctx = this.canvas.getContext('2d')!;
 +        const box = this.drawInfo.box;
 +
 +        ctx.beginPath();
@@ -162,4 +162,4 @@ export default class EventMark extends Engine.EventMark {
 
 改好后，刷新下页面，你可以应该可以看到下图效果：
 
-![Draw all box of component](https://user-images.githubusercontent.com/13781420/52521637-e5a45b80-2cb4-11e9-9830-38684d389668.png)
+![Draw all box of component](https://user-images.githubusercontent.com/13781420/52530608-2ba80080-2d43-11e9-82ec-0b6cfad2e262.png)
