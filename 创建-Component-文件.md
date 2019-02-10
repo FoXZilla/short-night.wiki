@@ -25,7 +25,7 @@ Timeline.ts
 叶子节点负责画东西，最简单的实现叶子节点的方法，只要实现`draw`方法即可。如轴体 AxisBody 的代码 `/Axis/AxisBody.ts`：
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class AxisBody extends Engine.AxisBody {
     theme = 'polar-day';
@@ -48,7 +48,7 @@ export default class AxisBody extends Engine.AxisBody {
 文件：`/Axis/AxisMilestone.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class AxisMilestone extends Engine.AxisMilestone {
     theme = 'polar-day';
@@ -62,7 +62,7 @@ export default class AxisMilestone extends Engine.AxisMilestone {
 文件：`/Axis/AxisScale .ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class AxisScale extends Engine.AxisScale {
     theme = 'polar-day';
@@ -76,7 +76,7 @@ export default class AxisScale extends Engine.AxisScale {
 文件：`/Axis/EventAxis.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class EventAxis extends Engine.EventAxis {
     theme = 'polar-day';
@@ -90,7 +90,7 @@ export default class EventAxis extends Engine.EventAxis {
 文件：`/Axis/EventMark.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class EventMark extends Engine.EventMark{
     theme = 'polar-day';
@@ -104,7 +104,7 @@ export default class EventMark extends Engine.EventMark{
 文件：`/Axis/EventAxis.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class EventAxis extends Engine.EventAxis {
     theme = 'polar-day';
@@ -118,7 +118,7 @@ export default class EventAxis extends Engine.EventAxis {
 文件：`/Axis/EventBody.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 
 export default class EventBody extends Engine.EventBody {
     theme = 'polar-day';
@@ -142,7 +142,7 @@ export default class EventBody extends Engine.EventBody {
 你以为叶子组件的“代码好简单”到此为止了吗？不，逻辑组件的代码更简单。以`/Event/index.ts`为例：
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 import EventBody from './EventBody';
 import EventAxis from './EventAxis';
 import EventMark from './EventMark';
@@ -166,7 +166,7 @@ export default class Event extends Engine.Event {
 你甚至可以省略子节点的类型，让代码只有10行！
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 import EventBody from './EventBody';
 import EventAxis from './EventAxis';
 import EventMark from './EventMark';
@@ -186,7 +186,7 @@ export default class Event extends Engine.Event {
 文件`/Axis/index.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 import AxisBody from './AxisBody';
 import AxisMilestone from './AxisMilestone';
 import AxisScale from './AxisScale';
@@ -204,7 +204,7 @@ export default class Axis extends Engine.Axis {
 文件`/Timeline.ts`
 
 ```ts
-import * as Engine from '@foxzilla/short-night';
+import * as Engine from 'short-night';
 import Axis from './Axis';
 import Event from './Event';
 
