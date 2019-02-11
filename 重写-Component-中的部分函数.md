@@ -50,7 +50,7 @@ export default class EventBody extends Engine.EventBody {
 +   }
 
     draw() {
-        const ctx = this.canvas.getContext('2d');
+        const ctx = this.canvas.getContext('2d')!;
         const box = this.drawInfo.box;
 
         ctx.beginPath();
