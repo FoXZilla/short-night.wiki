@@ -1,4 +1,4 @@
-Welcome to the document for Short Night.
+Welcome to the document for Short Night!
 
 > English: [The night is short, walk on girl.](https://github.com/FoXZilla/short-night/wiki/English)
 
