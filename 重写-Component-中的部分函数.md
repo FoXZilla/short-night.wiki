@@ -74,3 +74,20 @@ export default class EventBody extends Engine.EventBody {
 显示效果如下：
 
 ![Rewrite createElement](https://user-images.githubusercontent.com/13781420/52523456-9ff38d00-2ccc-11e9-898d-2485cb2e3304.png)
+
+`.createElement()`方法的目的是创建一个 DOM 节点填充`this.element`。上边的重写方法中，我们首先调用了`super.createElement()`并保存其返回值，这是因为 Short Night 中很多方法都要求**子类中必须调用父类的方法，并返回相同的返回值**。你可以通过如下两种方式来实现类似于`beforeCreateElement`和`afterCreateElement`的效果：
+
+```ts
+createElement() {
+    const flag = super.createElement();
+    // 在 this.element 创建后做点什么
+    return flag;
+}
+
+createElement() {
+    // 在 this.element 创建前做点什么
+    return super.createElement();
+}
+```
+
+返回值的校验主要是为了防止时间线开发者忘记调用`super.xxx()`。
