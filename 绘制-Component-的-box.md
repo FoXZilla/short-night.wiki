@@ -59,7 +59,7 @@ AxisBody负责绘制时间轴的轴体部分，我们在`draw()`中加上几行�
 
 不同的 Component 内的`drawInfo`各不相同，但是所有的 Component 都一定有`drawInfo.box`。所以，我们不妨先把所有 Component 的`drawInfo.box`都画出来。
 
-但在画之前，我们要明确一个观念：
+但在画之前，我们要明确一个概念：
 
 > 只有6个叶子 Component 才负责绘制，其他的3个逻辑 Component （`/Timeline.ts`、`/Axis/index.ts`、`/Event/index.ts`）只是负责管理其叶子节点
 
@@ -122,7 +122,7 @@ export default class AxisScale extends Engine.AxisScale {
  }
 ```
 
-文件`/Event/EventBody.ts
+文件`/Event/EventBody.ts`
 
 ```diff
 export default class EventBody extends Engine.EventBody {
