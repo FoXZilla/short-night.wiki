@@ -31,6 +31,10 @@ export default class ApplyCounter implements Partial<Extension> {
             comp.extraData.applyCount = 1;
         }
     }
+
+    onDraw (comp:Component){
+        console.log(`${comp.name}: ${comp.extraData.applyCount}`);
+    }
 }
 ```
 
@@ -39,6 +43,7 @@ export default class ApplyCounter implements Partial<Extension> {
 ```ts
 import { Extension, ExtensionManager } from 'short-night/extensions';
 import { ExtraData } from 'short-night/extensions';
+import { Component, Timeline } from 'short-night';
 
 declare module 'short-night/extensions' { // 声明 ext 下的 ExtraData 新增一个属性
     export interface ExtraData {
@@ -52,7 +57,13 @@ export default class ApplyCounter implements Partial<Extension> {
     }
 
     async onApply(comp:Component) {
-        this.etx.extraData.applyCountAll++;
+        this.etx.extraData.applyCountAll!++;
+    }
+
+    onDraw(comp:Component) {
+        if (Timeline.is(comp)) { // 保证只打印一次
+            console.log(`amount: ${this.etx.extraData.applyCountAll}`);
+        }
     }
 }
 ```
