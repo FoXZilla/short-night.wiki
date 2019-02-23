@@ -141,7 +141,7 @@ export default class EventBody extends Engine.EventBody {
  }
 ```
 
-文件`/Event/EventMark.ts
+文件`/Event/EventMark.ts`
 
 ```diff
 export default class EventMark extends Engine.EventMark {
