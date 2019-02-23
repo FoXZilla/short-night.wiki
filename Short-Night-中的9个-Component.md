@@ -3,13 +3,13 @@
 一个由 Short Night 绘制出的 Timeline 包含8个子组件。一个 TImeline 包含：
 
 - 一个 *轴（Axis）* 包括
-  - 许多个 *里程碑（AxisMilestone）*
-  - 许多个 *比例尺（AxisScale）*
+  - 多个 *里程碑（AxisMilestone）*
+  - 多个 *比例尺（AxisScale）*
   - 一个 *轴体（AxisBody）*
 - 许多个 *事件（Event）*，单个事件包括：
   - 一个 *事件体（EventBody）*
   - 一个 *事件标记（EventMark）*
-  - 可能还有一个 *事件辅轴（EventAxis）*
+  - 可能有一个 *事件辅轴（EventAxis）*
 
 下图是 Short Night Component 结构图：
 
@@ -25,15 +25,15 @@
 
 Axis 包括 EventBody、AxisMilestone、AxisScale 三个子组件：
 
-- AxisBody 黑色的竖线
-- AxisMilestone 黑色竖线上的包含年份的灰色方块
-- AxisScale 黑色竖线上的橙色小方块
+- AxisBody 黑色的竖线。表示整个时间
+- AxisMilestone 黑色竖线上的包含年份的灰色方块。表示一些大时间节点，如年份
+- AxisScale 黑色竖线上的橙色小方块。表示一些小时间节点，如月份或季度
 
 Event 包括 EventBody、AxisMilestone、AxisScale 三个子组件：
 
-- EventBody 淡灰色的、包含很多文字的大块
-- EventMark 黑色竖线上的红色圆点
-- EventAxis 红色圆点右侧的黑色细线
+- EventBody 淡灰色的、包含很多文字的大块。表示事件信息
+- EventMark 黑色竖线上的红色圆点。表示事件发生的时间
+- EventAxis 红色圆点右侧的黑色细线。表示事件持续与结束的时间
 
 Timeline 包括 Event 和 Axis。
 
