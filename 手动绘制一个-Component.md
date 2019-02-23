@@ -23,7 +23,7 @@ const eventBody = new EventBody({canvas, container, ext});
 const eventAxis = new EventAxis({canvas, container, ext});
 ```
 
-前边也说过，`Timeline.mount`是讲一个 DOM 节点初始化供 Short Night，其返回一个 `canvas` 和 `container` DOM节点，这2个 DOM 节点需要在 Short Night Component 构造时传入。在 Component 中，你也可以通过`this.canvas`和`this.container`引用。
+前边也说过，`Timeline.mount`是将一个 DOM 节点初始化，其返回一个 `canvas` 和 `container` DOM节点，这2个 DOM 节点需要在 Short Night Component 构造时传入。在 Component 中，你也可以通过`this.canvas`和`this.container`拿到构造时的传入。
 
 `ext`则稍微复杂了一些，不管我们暂时用不到它，所以直接初始化并传入即可。
 
@@ -75,7 +75,9 @@ const eventAxis = new EventAxis({canvas, container, ext});
 
 ![Draw an event manually](https://user-images.githubusercontent.com/13781420/52523266-949f6200-2cca-11e9-8cb3-b7d41e343998.png)
 
-上边的代码中，为了使用方便，我用了一个只执行的异步函数包裹，确保可以使用 await 。你可能会发现 EventMark 没有盖住上边的横线，这很正常，因为这和`draw()`的次序有关。
+上边的代码中，为了使用方便，我们用了一个自执行的异步函数包裹，确保可以使用 await 。
+
+你可能会发现 EventMark 没有盖住上边的横线，这很正常，因为这和`draw()`的次序有关。
 
 
 
