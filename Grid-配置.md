@@ -1,7 +1,7 @@
 Grid 独立于 drawInfo，在扩展和逻辑 Component 之间使用，其功能比较广，主要有：
 
-- 控制扩展和逻辑 Component 的某些行为，比如在 timeline.apply() 中设置 Canvas 的宽度，在 ConflictFixer 中控制 EvnetAxis 单次移动的大小
-- 参与计算叶子 Component 的 drawInfo，比如 grid.axisWidth 直接为成了 axisBody.width
+- 控制扩展和逻辑 Component 的某些（默认）行为，比如在 timeline.apply() 中设置 Canvas 的宽度，在 ConflictFixer 中控制 EvnetAxis 单次移动的大小
+- 参与计算叶子 Component 的 drawInfo，比如 `grid.axisWidth` 直接为成了 `axisBody.width`
 
 Grid 不存在与叶子 Component 中。若叶子 Component 想要使用 Grid 中的信息，应该使用 drawInfo，由父节点将 Gird 赋值到叶子节点的 drawInfo 中。
 
