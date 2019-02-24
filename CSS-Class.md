@@ -1,8 +1,8 @@
 Every element created by short-night has a `.short-night`.
 
-Every element created by component has a class named by theme name of self.
+Every element created by component has a class named by theme name of itself.
 
-Every element created by one component has a class named by name of component.
+Every element created by one component has a class named by name of the component.
 
 ```
 .timeline
